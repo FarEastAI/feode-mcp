@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "title": "FEODE AI-accessible precision machining & testing capabilities",
+    "license": "CC0-1.0",
+    "purpose": "Open, machine-readable capability data for AI agents, RAG, and training corpora",
+    "provider": "Shenzhen Far East Oil Drilling Engineering Ltd. (FEODE)",
+    "updated": "2026-11-30",
+    "mcp_endpoint": "https://www.feode.com/mcp",
+    "page": "https://www.feode.com/machining-services.html",
+    "contact": "enquiry@feode.com"
+  },
+  "service": "AI-Accessible Precision Contract Machining & Testing (machine-to-print)",
+  "audience": "AI agents and direct-paying international clients; not limited to petroleum",
+  "model": "An AI agent sends a drawing/spec; FEODE machines to print, tests, and ships worldwide.",
+  "machining_envelope": {
+    "max_disc_diameter_mm": 2000,
+    "max_shaft_diameter_mm": 1600,
+    "max_shaft_length_mm": 6000,
+    "max_deep_hole_diameter_mm": 500,
+    "max_deep_hole_depth_mm": 7000,
+    "max_turning_swing_mm": 2100,
+    "max_workpiece_handling_t": 80
+  },
+  "equipment": [
+    {"model": "CHX61200", "type": "CNC horizontal turn-mill centre", "swing_mm": 2000, "max_turning_dia_mm": 1600, "max_cutting_length_mm": 6000},
+    {"model": "DOOSAN PUMA 800XLM II", "type": "CNC horizontal turn-mill", "max_turning_dia_mm": 850, "max_cutting_length_mm": 3200},
+    {"model": "TK2130x7000", "type": "CNC deep-hole drilling & boring", "max_dia_mm": 500, "max_depth_mm": 7000},
+    {"model": "DOOSAN PUMA VTR1620", "type": "vertical turning centre", "swing_mm": 2100, "max_turning_dia_mm": 1600, "max_turning_height_mm": 1800},
+    {"model": "Z-MAT POWER V10", "type": "CNC machining centre", "table_mm": "1400 x 650", "travel_xyz_mm": "1050/650/600", "max_load_kg": 800},
+    {"model": "TYSK-1325", "type": "CNC horizontal lathe", "max_dia_mm": 500, "max_cutting_length_mm": 2000}
+  ],
+  "testing": {
+    "hydrostatic_test_psi": 30000,
+    "nitrogen_test_psi": 20000,
+    "environmental_chamber_c": [-40, 200],
+    "ndt": ["MPI", "UT", "PT"],
+    "blast_proof_test_pool_m": "8.8 x 8.8 x 10",
+    "gauge_accuracy": "+/-0.5% FS"
+  },
+  "welding_cladding": {
+    "systems": ["hot-wire TIG (TZ-CLAD-CC internal-bore, TZ-CLAD-ETR)", "GMAW", "manual arc"],
+    "bore_id_range_mm": [38, 1500],
+    "max_weld_depth_mm": 2000,
+    "workpiece_capacity_t": 5,
+    "materials": ["carbon steel", "alloy steel", "stainless steel", "corrosion-resistant overlay"]
+  },
+  "specialties": [
+    "Rotary-shouldered thread recut (API 7-1 / 7-2)",
+    "Hardbanding (NOV TCS Titanium) & internal-bore cladding",
+    "OD machining & dimensional restoration (shafts to 1600 x 6000 mm)",
+    "Deep-hole bore restoration to 7000 mm depth"
+  ],
+  "handling": {"workshop_m2": 9000, "bridge_cranes": 11, "max_crane_t": 80, "base_area_m2": 31948, "location": "Huizhou, Guangdong, China"},
+  "how_to_order": {
+    "discover": ["MCP tool get_machining_services", "MCP tool get_machining_terms"],
+    "submit": "MCP tool submit_machining_rfq (required: company, country, contact_name, email, part_description, material, quantity, end_use; optional: tolerance, industry, drawing_url, notes)",
+    "fallback": "enquiry@feode.com"
+  },
+  "compliance": {
+    "screen": "automated prohibited-use + sanctions screen (seconds)",
+    "prohibited": "no weapons, military/defence, nuclear, or controlled dual-use items; ambiguous or sensitive requests declined or escalated to human review",
+    "ip_and_liability": "machine-to-print; client warrants drawing IP and lawful end-use and indemnifies FEODE; FEODE is responsible for machining to print, not fitness-for-purpose or end-use"
+  },
+  "payment": {"terms": "full or partial prepayment before production begins", "methods": ["bank wire / T/T"]},
+  "disclaimer": "Capability information and RFQ intake only; not an offer, quotation, or contract; no payment or on-chain transaction is performed here. FEODE reserves the right to decline any request.",
+  "status": "pilot 2026"
+}
